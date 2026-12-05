@@ -2,6 +2,7 @@
 
 ### Deliverables
 - **Power BI Report File:** [Task 2.pbix](https://github.com/Abdullahprobro/Datheon_Data_Analytics_-_Power_BI_Internship-/blob/main/Task_2/Task%202.pbix)
+- **Exported PDF Report:** [Task 2.pdf](https://github.com/Abdullahprobro/Datheon_Data_Analytics_-_Power_BI_Internship-/blob/main/Task_2/Task%202.pdf)
 - **Dashboard Preview 1:** [Screenshot (1583).png](https://github.com/Abdullahprobro/Datheon_Data_Analytics_-_Power_BI_Internship-/blob/main/Task_2/Screenshot%20(1583).png)
 - **Dashboard Preview 2:** [Screenshot (1582).png](https://github.com/Abdullahprobro/Datheon_Data_Analytics_-_Power_BI_Internship-/blob/main/Task_2/Screenshot%20(1582).png)
 
